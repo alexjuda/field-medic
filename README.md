@@ -6,7 +6,7 @@ One repo, one Dockerfile, public on GitHub, images on GHCR. Edit the Dockerfile 
 
 - **Base:** `debian:bookworm-slim`
 - **Packages:** apt for libs (curl, dig, mtr, tcpdump, psql, redis-cli, ...), [eget](https://github.com/egench/eget) for static CLI binaries (kubectl, helm, ...)
-- **Arch:** arm64 for now; amd64 behind a flag
+- **Arch:** arm64
 - **No version pinning** — debug kit, not supply chain
 
 ## Usage
